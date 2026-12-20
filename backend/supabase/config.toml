@@ -1,0 +1,4 @@
+project_id = "neuro-ai"
+
+[functions.neuro-ai-assistant]
+verify_jwt = false

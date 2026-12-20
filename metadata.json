@@ -1,0 +1,6 @@
+{
+  "name": "NEURO AI",
+  "description": "Personal AI & Technology Intelligence Operating System connecting research, learning, models, experiments, and execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
